@@ -60,7 +60,7 @@ Each message is represented using eleven 8-bit ASCII values. Unused character po
 The following image represents the RTL architecture of the LCD Display Controller generated using Xilinx Vivado.
 
 <p align="center">
-  <img src="images/LCD_sch.png" width="850" alt="Vivado RTL Schematic">
+  <img src="LCD_sch.png" width="850" alt="Vivado RTL Schematic">
 </p>
 
 ## 🧪 Simulation Results
@@ -79,7 +79,7 @@ The design was functionally verified using a Verilog testbench.
 The waveform demonstrates message selection and the corresponding LCD data and control-signal activity.
 
 <p align="center">
-  <img src="images/LCD_sim.png" width="950" alt="LCD Controller Simulation Waveform">
+  <img src="LCD_sim.png" width="950" alt="LCD Controller Simulation Waveform">
 </p>
 
 ## 🛠️ Tools and Technologies
