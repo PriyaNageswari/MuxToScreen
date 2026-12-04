@@ -79,7 +79,7 @@ The design was functionally verified using a Verilog testbench.
 The waveform demonstrates message selection and the corresponding LCD data and control-signal activity.
 
 <p align="center">
-  <img src="LCD_sim.png" width="950" alt="LCD Controller Simulation Waveform">
+  <img src="LCD_collage.png" width="950" alt="LCD Controller Simulation Waveform">
 </p>
 
 ## 🛠️ Tools and Technologies
