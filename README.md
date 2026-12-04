@@ -25,7 +25,7 @@ The design combines a Message Selection Multiplexer (MUX) and an FSM-based LCD C
 The overall architecture consists of a message selection MUX, an LCD controller FSM, and a 16×2 LCD interface.
 
 <p align="center">
-  <img src="images/LCD_block_dgm.png" width="850" alt="LCD Controller Block Diagram">
+  <img src="LCD_block_dgm.png" width="850" alt="LCD Controller Block Diagram">
 </p>
 
 ## ⚙️ RTL Architecture
